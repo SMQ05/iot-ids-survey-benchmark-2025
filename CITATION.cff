@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying paper in your research, please cite it using the metadata below."
+title: "Beyond Surveys: A Reproducible, Open Benchmark and Taxonomy for IoT Intrusion Detection Systems"
+authors:
+  - family-names: Qasim
+    given-names: Syed Muhammad
+    orcid: "0000-0000-0000-0000"
+    affiliation: "Independent Researcher"
+  - family-names: Alazab
+    given-names: Ammar
+    affiliation: "Charles Darwin University"
+  - family-names: Khraisat
+    given-names: Ansam
+    affiliation: "Charles Darwin University"
+    role: "seed survey authors"
+date-released: "2025-09-13"
+version: "0.1.0"
+url: "https://github.com/SMQ05/iot-ids-benchmark-2025"
+type: software
+license: MIT
+abstract: |
+  This repository accompanies a systematic literature review and living benchmark
+  for intrusion detection systems in the Internet of Things (IoT).  It extends
+  existing surveys by providing an expanded taxonomy, reproducible evaluation
+  harness, synthetic generators and baseline implementations covering
+  classical, deep and streaming learning paradigms.

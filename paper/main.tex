@@ -1,0 +1,72 @@
+% Main manuscript for the IoT IDS Benchmark 2025
+\documentclass[10pt]{article}
+\usepackage{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{float}
+\usepackage{booktabs}
+\geometry{margin=1in}
+
+\title{Beyond Surveys: A Reproducible Benchmark and Expanded Taxonomy for\protect\\Intrusion Detection in the Internet of Things}
+\author{Syed~Muhammad~Qasim\\}
+\date{2025}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This manuscript presents a systematic literature review and living benchmark for
+intrusion detection systems (IDS) in the Internet of Things.  Building on
+earlier surveys\cite{Khraisat2021IDSReview}, we introduce an expanded taxonomy
+covering detection techniques, deployment strategies, validation methods,
+attack classes, data modalities and edge constraints.  We provide a
+reproducible evaluation harness with baseline implementations spanning
+classical, deep and streaming machine learning.  Our open repository supplies
+scripts to acquire datasets, preprocess them into a common schema, generate
+synthetic attacks and produce all tables and figures in this paper.  We
+highlight critical pitfalls in existing datasets, demonstrate leakage
+detection tools and quantify model accuracy–latency–memory trade‑offs across
+multiple IoT scenarios.
+\end{abstract}
+
+\section{Introduction}
+% TODO: Write introduction describing IoT IDS challenges and positioning
+
+\section{Background and Related Work}
+% Summarise existing surveys and highlight shortcomings
+
+\section{Methods}
+% Describe SLR protocol and benchmark design
+
+\section{Taxonomy}
+% Present expanded taxonomy diagram and rationale
+
+\section{Datasets}
+% Describe public datasets, synthetic generators and schema
+
+\section{Models and Baselines}
+% Outline implemented models and configurations
+
+\section{Evaluation Protocols}
+% Describe metrics, splits, drift scenarios
+
+\section{Results}
+% Present tables and figures
+
+\section{Discussion}
+% Interpret results, edge deployability, open problems
+
+\section{Threats to Validity}
+% Discuss internal/external validity and limitations
+
+\section{Ethics and Responsible Use}
+% Mention ethical considerations and misuse potential
+
+\section{Conclusion}
+% Summarise contributions and future work
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}

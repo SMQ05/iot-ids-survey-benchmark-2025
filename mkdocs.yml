@@ -1,0 +1,33 @@
+site_name: IoT IDS Benchmark 2025
+site_description: >-
+  Reproducible benchmark and taxonomy for intrusion detection in the Internet of
+  Things, including datasets, models, evaluation harness and systematic
+  literature review.
+site_url: https://smq05.github.io/iot-ids-benchmark-2025/
+repo_url: https://github.com/SMQ05/iot-ids-benchmark-2025
+repo_name: SMQ05/iot-ids-benchmark-2025
+theme:
+  name: material
+  palette:
+    scheme: default
+    primary: blue
+    accent: light-blue
+  features:
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.instant
+    - search.highlight
+    - search.suggest
+
+nav:
+  - Home: index.md
+  - Seed Survey Notes: seed_survey_notes.md
+  - Protocol: protocol.md
+  - Data Schema: data_schema.md
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - footnotes
+  - toc:
+      permalink: true

@@ -1,0 +1,76 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$.py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+venv/
+.venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+.coverage
+.tox/
+
+# Env files
+.env
+.envrc
+.python-version
+
+# Mac OS / Linux / Windows files
+*.DS_Store
+*.dSYM/
+thumbs.db
+
+# Data (raw and external) are not tracked
+data/raw/
+data/external/
+
+# Results and temporary outputs
+results/
+outputs/
+
+# Build artefacts
+*.log
+.mypy_cache/
+.pylint.d/
+
+# Node modules (for docs site or other tools)
+node_modules/
+
+# MkDocs and site
+site/
+
+# Visualisation caches
+.cache/
